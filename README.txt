@@ -1,4 +1,5 @@
-Portfolio Interactive V3
-Open index.html from this extracted folder, or deploy the full folder to Netlify.
-MODE: original V08(1), automatic orbit when embedded. Normal wheel scrolls portfolio; Shift+wheel zooms the model or browses the embedded project.
-All 4 projects share the paw cursor. MEW: 402:874 native aspect.
+MAO. Portfolio — Multipage edition
+
+Open index.html. Each title navigates to its own HTML page. Keep all files and folders together for local use or Netlify deployment.
+Home: index.html; Profile: about.html; Graphic: graphic.html; MODE: mode.html; Travel: travel.html; Matcha: mew.html; Books: books.html.
+All four original interactive subprojects are preserved unchanged. Shift + wheel retains the previous embedded-project controls.
